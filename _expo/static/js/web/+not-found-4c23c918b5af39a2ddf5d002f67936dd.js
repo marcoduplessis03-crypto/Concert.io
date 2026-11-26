@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]),n=r(d[1]);function u(){return(0,n.jsxs)(t.Page,{children:[(0,n.jsx)(t.Heading,{title:"Page not found"}),(0,n.jsx)(t.RouteButton,{href:"/",label:"Go home"})]})}},760,[774,6]);
